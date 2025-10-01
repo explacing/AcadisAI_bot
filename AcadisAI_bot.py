@@ -15,7 +15,7 @@ if not TOKEN:
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
-
+v
 # --- Клавиатура ---
 main_kb = ReplyKeyboardMarkup(
     keyboard=[
